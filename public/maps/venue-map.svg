@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1248" height="1628" viewBox="0 0 1248 1628">
+<defs><style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&amp;display=swap');
+.script{font-family:'Great Vibes',cursive;fill:#f5d5a0}
+.caps{font-family:'Playfair Display',serif;text-transform:uppercase;letter-spacing:6px;fill:rgba(245,213,160,.75)}
+.lbl{font-family:Roboto,'Helvetica Neue',Arial,sans-serif;font-weight:900;fill:#fff;text-anchor:middle;letter-spacing:0.3px}
+.lblD{font-family:Roboto,'Helvetica Neue',Arial,sans-serif;font-weight:900;fill:#fff;text-anchor:middle;letter-spacing:0.3px}
+.sub2{font-family:Roboto,'Helvetica Neue',Arial,sans-serif;font-weight:500;text-anchor:middle}
+.lm{font-family:Roboto,'Helvetica Neue',Arial,sans-serif;font-weight:500;fill:#8a6a3e;text-anchor:middle;letter-spacing:1px}
+.badgeT{font-family:Roboto,'Helvetica Neue',Arial,sans-serif;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.lg{font-family:'Cormorant Garamond',serif;font-weight:700;fill:#f5d5a0}
+.lgH{font-family:'Great Vibes',cursive}
+</style>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#2d0a0a"/><stop offset=".3" stop-color="#4a1020"/><stop offset=".5" stop-color="#6b1530"/>
+ <stop offset=".7" stop-color="#4a1020"/><stop offset="1" stop-color="#1a0505"/></linearGradient>
+<radialGradient id="glowA" cx=".3" cy=".8" r=".5"><stop offset="0" stop-color="rgb(180,40,20)" stop-opacity=".4"/><stop offset="1" stop-color="rgb(180,40,20)" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowB" cx=".7" cy=".2" r=".5"><stop offset="0" stop-color="rgb(200,120,20)" stop-opacity=".3"/><stop offset="1" stop-color="rgb(200,120,20)" stop-opacity="0"/></radialGradient>
+<radialGradient id="flame" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#fff8c0"/><stop offset=".45" stop-color="#ffcc00"/><stop offset="1" stop-color="#ff6a00" stop-opacity=".9"/></radialGradient>
+<linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c87a3a"/><stop offset="1" stop-color="#7a3a12"/></linearGradient>
+<linearGradient id="goldG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5d5a0"/><stop offset=".5" stop-color="#d4a456"/><stop offset="1" stop-color="#b8860b"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glowBig" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="textGlow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feFlood flood-color="#d4a456" flood-opacity=".6"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="shadow" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#000" flood-opacity=".45"/></filter>
+<clipPath id="clip"><rect x="240" y="20" width="1240" height="1620" rx="18"/></clipPath>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8f1d21"/></marker>
+</defs>
+
+<g transform="translate(-236,-16)"><g><g clip-path="url(#clip)">
+<rect x="240" y="20" width="1240" height="1620" fill="#f6ead2"/>
+<path d="M262,915 C330,890 500,885 570,905 C590,960 585,1060 590,1150 C592,1210 585,1240 560,1240 C470,1230 380,1190 320,1150 C270,1110 255,1040 258,980 Z" fill="#cfe1e2" stroke="#8fb0b3" stroke-width="3"/>
+<path d="M1207.8,1041.7 L1420,952.6 L1420,1106 L1260,1106 L1260,1145 L1170,1057.6 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1260,1106 L1420,1106 L1420,1355 L1260,1355 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1420,1062 L1490,1062 L1490,1212 L1420,1212 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1360,595 L1430,590 L1440,670 L1365,700 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1410,520 L1500,500 L1500,670 L1440,670 L1430,590 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M240,1395 L460,1395 L460,1460 L345,1460 L345,1640 L240,1640 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M335,570 L440,570 L658,570 L658,667 L720,675 L765,730 L870,668 L982,925 L1034.5,1050.0 L960,1114 L944,1125 L944,1660 L739,1660 L739,1400 L721,1275 L715,1200 L705,1100 L688,1000 L662,920 L622,862 L575,832 L520,822 L500,805 L400,805 L375,745 L375,600 L335,600 Z" fill="#fffaf0" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M598,158 L718,158 L718,265 L598,265 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M718,160 L810,160 L810,255 L718,255 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M830,30 L1150,38 L1150,108 L830,108 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M335,260 L548,260 L548,395 L440,395 L440,570 L335,570 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1072.6,443.5 L1161.5,397.6 L1207.4,486.5 L1118.5,532.4 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1007.1,607.0 L1105.8,563.0 L1149.0,662.0 L1050.3,706.0 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1132.3,861.9 L1240,812 L1380,800 L1450,940 L1207.8,1041.7 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M870.0,668.0 L927.6,642.4 L970.8,741.4 L913.2,767.0 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M927.6,642.4 L1007.1,607.0 L1050.3,706.0 L970.8,741.4 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M913.2,767.0 L1050.3,706.0 L1097.1,813.3 L960.0,874.3 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1050.3,706.0 L1149.0,662.0 L1217.8,819.8 L1119.1,863.7 Z" fill="#c9bdaf" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1007.1,607.0 L1105.8,563.0 L1149.0,662.0 L1050.3,706.0 Z" fill="#a65e49" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1025.0,203.0 L830,203 L830,252 Q762.9,291.0 762.7,314.4 Q791.2,350.5 854.2,354.1 Q850.1,417.1 882.5,449.8 Q927.1,461.5 979.5,426.4 Q1014.1,479.2 1059.7,485.9 Q1097.9,469.7 1097.0,368.0 Z" fill="#cfe1e2" stroke="#8fb0b3" stroke-width="3" stroke-linejoin="round"/>
+<path d="M440,395 L548,395 L548,272 L658,272 L658,570 L440,570 Z" fill="#4a111f" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M335,72 L565,72 L565,260 L335,260 Z" fill="#93ab5e" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M658,481 L750,485 L752,552 L825,590 L897,567 L922.6,644.6 L870,668 L765,730 L720,675 L658,667 Z" fill="#c49a52" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M944,1125 L1034.5,1050.0 L1057.5,1104.8 L1170.0,1057.6 L1260,1145 L1260,1355 L944,1355 Z" fill="#93ab5e" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M982,925 L1132.3,861.9 L1207.8,1041.7 L1057.5,1104.8 Z" fill="#8f1d21" stroke="#a8865a" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="955" y="310" class="lbl" font-size="26" style="fill:#4f7f86">Swimming</text><text x="955" y="343" class="lbl" font-size="26" style="fill:#4f7f86">Pool</text>
+<text x="450" y="160" class="lblD" font-size="34">Haldi</text><text x="450" y="198" class="sub2" font-size="28" style="fill:#fff">Lawn</text>
+<text x="603" y="330" class="lbl" font-size="22">Food</text><text x="603" y="360" class="sub2" font-size="22" style="fill:#fff">Area</text>
+<text x="549" y="480" class="lbl" font-size="34">Sangeet</text><text x="549" y="518" class="sub2" font-size="28" style="fill:#fff">Banquet</text>
+<text x="785" y="635" class="lbl" font-size="26">Reception</text>
+<text x="1095" y="975" class="lbl" font-size="24">Wedding</text><text x="1095" y="1008" class="sub2" font-size="28" style="fill:#fff">Hall</text>
+<text x="1102" y="1225" class="lblD" font-size="34">Wedding</text><text x="1102" y="1265" class="sub2" font-size="30" style="fill:#fff">Lawn</text>
+<text x="425" y="1075" class="lm" font-size="26">Pond</text>
+<text x="500" y="690" class="lm" font-size="22">Parking</text><text x="870" y="955" class="lm" font-size="22">Parking</text>
+<text x="1140" y="472" class="lm" font-size="17">Agnee</text><g transform="translate(1078,612)"><circle r="15" fill="#fff"/><g stroke="#a65e49" stroke-width="1.8" stroke-linecap="round" fill="none"><path d="M-6,-8 L-6,-2 M-3.5,-8 L-3.5,-2 M-1,-8 L-1,-2 M-6,-2 Q-3.5,1 -1,-2 M-3.5,-1 L-3.5,9"/></g><path d="M4.5,-8 Q8.5,-4 7,2 L5.5,2 L5.5,9" stroke="#a65e49" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="#a65e49"/></g><text x="1078" y="652" class="lbl" font-size="19">Yagna</text>
+<path d="M822,1600 L822,1200 C818,1100 790,1000 768,915" fill="none" stroke="#8f1d21" stroke-width="10" stroke-linecap="butt" stroke-dasharray="30 18" marker-end="url(#ah)"/>
+</g></g>
+<rect x="240" y="20" width="1240" height="1620" rx="18" fill="none" stroke="url(#goldG)" stroke-width="5"/>
+<text x="962" y="1600" class="lbl" font-size="22" style="fill:#5a1014;text-anchor:start;paint-order:stroke;stroke:#f6ead2;stroke-width:6px;stroke-linejoin:round">Entry from road</text>
+<g transform="translate(1418,82)"><circle r="40" fill="#5a0f0f" stroke="#d4a456" stroke-width="3"/><g transform="rotate(-15)"><path d="M0,-20 L7,2 L0,-1 L-7,2 Z" fill="#8f1d21" stroke="#f5d5a0" stroke-width="1"/><path d="M0,26 L7,2 L0,5 L-7,2 Z" fill="#f5d5a0"/><text y="-28" class="badgeT" font-size="15" style="fill:#d4a456">N</text></g></g>
+</g>
+</svg>

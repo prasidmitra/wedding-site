@@ -85,31 +85,11 @@ export const inrChannel: PaymentChannel = {
 
 export const gifts: RegistryGift[] = [
   {
-    id: "nintendo-switch-2",
-    kind: "buy",
-    kicker: "Something to unwrap",
-    title: "Nintendo Switch 2",
-    blurb:
-      "For rainy Kolkata afternoons, long flights, and settling — once and for all — who is better at Mario Kart.",
-    buy: {
-      label: "Buy it for us",
-      href: "https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-bundle-128067/?slug=nintendo-switch-2-mario-kart-world-bundle-128067",
-    },
-  },
-  {
     id: "honeymoon-fund",
     kind: "fund",
     kicker: "An adventure for two",
     title: "The Honeymoon Fund",
     blurb:
       "After the pheras and the goodbyes, a slow trip somewhere warm. Help us get there — and stay a few extra days.",
-  },
-  {
-    id: "general-cash",
-    kind: "fund",
-    kicker: "Or simply, a little something",
-    title: "A gift for whatever comes next",
-    blurb:
-      "A new home, a rainy-day fund, or a very good bottle of champagne. Whatever it goes toward, it'll be received with gratitude.",
   },
 ];

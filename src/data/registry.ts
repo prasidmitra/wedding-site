@@ -60,13 +60,13 @@ export const registryComingSoon = {
   lead: "We're putting the finishing touches on our list of gifts. Check back soon — it'll be worth the wait.",
 };
 
-// ✏️ EDIT ME — your real Zelle / Venmo / UPI details (shared by every fund gift).
+// Payment details shared by every fund gift.
 export const usdChannel: PaymentChannel = {
   id: "usd",
   label: "Send USD",
   methods: [
-    { label: "Zelle", href: "mailto:your-zelle@example.com", hint: "your-zelle@example.com" },
-    { label: "Venmo", href: "https://venmo.com/your-handle", hint: "@your-handle" },
+    { label: "Zelle", href: "mailto:prasidmitra@gmail.com", hint: "prasidmitra@gmail.com" },
+    { label: "Venmo", href: "https://venmo.com/Prasid-Mitra", hint: "@Prasid-Mitra" },
   ],
 };
 
@@ -76,8 +76,8 @@ export const inrChannel: PaymentChannel = {
   methods: [
     {
       label: "UPI",
-      href: "upi://pay?pa=yourvpa%40bank&pn=Tanuja%20%26%20Prasid&cu=INR",
-      hint: "yourvpa@bank",
+      href: "upi://pay?pa=prasidmitra%40oksbi&pn=Tanuja%20%26%20Prasid&cu=INR",
+      hint: "prasidmitra@oksbi",
       noteParam: "tn",
     },
   ],
